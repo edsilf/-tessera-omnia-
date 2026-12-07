@@ -75,7 +75,7 @@ The Seth Center book guide states the core idea as: "You create your own reality
 
 ## 4. Mooji — observe what arises; aware of Awareness
 
-The user named "Muji" as a fourth primary framework and noted that there is already a lot of YouTube material. He did not, in that first instruction, give a one-line operating principle. Later wording from their ChatGPT export, treated here as **The user's framing**, is: observe what arises; be aware of Awareness; rest in the natural state. See [[notes/dans-framings-from-chatgpt]].
+The user named "Muji" as a fourth primary framework and noted that there is already a lot of YouTube material. He did not, in that first instruction, give a one-line operating principle. Later wording from their ChatGPT export, treated here as **The user's framing**, is: observe what arises; be aware of Awareness; rest in the natural state. See [[notes/founder-framings-from-chatgpt]].
 
 This brain treats "Muji" as [[thinkers/mooji]] (Anthony Paul Moo-Young; [[traditions/mooji-advaita]]). Export-1 uses both spellings. The Japanese retail brand MUJI is unrelated.
 
@@ -155,7 +155,7 @@ Inference, labeled as such, from the official quotes above:
 
 ## Later wording from the user's ChatGPT export (2026-11-27)
 
-These lines are also **The user's framing**, from export-1. They do not replace the 2026-11-25 wording above. Full quotes and transcript links: [[notes/dans-framings-from-chatgpt]].
+These lines are also **The user's framing**, from export-1. They do not replace the 2026-11-25 wording above. Full quotes and transcript links: [[notes/founder-framings-from-chatgpt]].
 
 - He put Seth and Abraham together this way: "Seth said it was based upon your assumptions, and Abraham says pretty much the same thing: you get what you expect." And: "I'm basing all of this stuff on the underlying premise that you create your own reality and you get what you expect. Not what you desire, but what you expect, what you assume, your belief systems and what you focus on."
 - On Seth's language: "Assumption is close enough to belief system to be able to be considered synonymous in this specific context slash teaching."
@@ -165,13 +165,13 @@ These lines are also **The user's framing**, from export-1. They do not replace 
 
 ## The AND (added 2026-11-28)
 
-The user named *The Great Ænd Series* / the AND as personally important: for them it is a way out of duality and a way to realize they are also a divine being even in complete suffering, with an awareness of being in an illusion of darkness and also completely separate from it as the observer. He said this has a similar effect to Mooji's teaching of watching thoughts, being presence, and not identifying with them. That is **The user's framing** ([[notes/dans-framings-from-chatgpt]]). Official Adamus wording, typography, and the Walk On Shoud 9 connection are in [[notes/the-and]]. Series: [[notes/the-great-and-series]].
+The user named *The Great Ænd Series* / the AND as personally important: for them it is a way out of duality and a way to realize they are also a divine being even in complete suffering, with an awareness of being in an illusion of darkness and also completely separate from it as the observer. He said this has a similar effect to Mooji's teaching of watching thoughts, being presence, and not identifying with them. That is **The user's framing** ([[notes/founder-framings-from-chatgpt]]). Official Adamus wording, typography, and the Walk On Shoud 9 connection are in [[notes/the-and]]. Series: [[notes/the-great-and-series]].
 
 ## Related
 
 
 - Traditions: [[traditions/crimson-circle]], [[traditions/abraham-hicks]], [[traditions/seth-material]], [[traditions/mooji-advaita]], [[traditions/bashar]]
-- Notes: [[notes/spiritual-maxims]], [[notes/21-shaumbra-realizations]], [[notes/love-2-0]], [[notes/the-and]], [[notes/the-great-and-series]], [[notes/seth-assumption]], [[notes/law-of-attraction]], [[notes/adamus-seth-abraham-links]], [[notes/stop-seeking-approval-and-start-loving-yourself]], [[notes/abraham-negative-emotion-as-guidance]], [[texts/the-art-of-allowing]], [[notes/the-wisdom-pause]], [[notes/dans-framings-from-chatgpt]]
+- Notes: [[notes/spiritual-maxims]], [[notes/21-shaumbra-realizations]], [[notes/love-2-0]], [[notes/the-and]], [[notes/the-great-and-series]], [[notes/seth-assumption]], [[notes/law-of-attraction]], [[notes/adamus-seth-abraham-links]], [[notes/stop-seeking-approval-and-start-loving-yourself]], [[notes/abraham-negative-emotion-as-guidance]], [[texts/the-art-of-allowing]], [[notes/the-wisdom-pause]], [[notes/founder-framings-from-chatgpt]]
 - Media: [[media/official-youtube-channels]], [[media/the-merlin-fields-excerpts]], [[media/esther-hicks-why-negative-emotions-are-actually-guidance]], [[media/official-book-preview-2-the-art-of-allowing]], [[media/release-identity-and-gain-wisdom-wizdom-shoud-1-recap]]
 
 ## Sources

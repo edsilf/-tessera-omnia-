@@ -47,6 +47,6 @@ Automatic YouTube captions can mishear names and terms. Treat them as searchable
 
 ## Notes on content
 
-- The user's own-words notes (`notes/dans-framings-from-chatgpt.md`, `notes/recurring-themes-and-questions.md`, framings in topic notes, and `notes/core-principles.md`) are included, with personal-life details removed.
+- The user's own-words notes (`notes/founder-framings-from-chatgpt.md`, `notes/recurring-themes-and-questions.md`, framings in topic notes, and `notes/core-principles.md`) are included, with personal-life details removed.
 - The ChatGPT conversation index and screen-recording summary are included as maps of spiritual questions and of YouTube clips that were captured; the underlying personal chat transcripts are not.
 - The steadiness rule in `RULES.md` applies to any copy: the persona observes every input and is not changed by it.

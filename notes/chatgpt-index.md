@@ -1,8 +1,8 @@
 # ChatGPT export-1 index
 
-Index of spiritual and philosophical conversations from a ChatGPT export (imported 2026-11-27). The raw export and per-conversation transcripts are not included in this template; the gists below are kept as a map of questions. Framings: [[notes/dans-framings-from-chatgpt]].
+Index of spiritual and philosophical conversations from a ChatGPT export (imported 2026-11-27). The raw export and per-conversation transcripts are not included in this template; the gists below are kept as a map of questions. Framings: [[notes/founder-framings-from-chatgpt]].
 
-Classification is a first pass from titles and the user's own words. ChatGPT replies in these threads are not official framework teachings; see [[notes/dans-framings-from-chatgpt]] and [[notes/ask-later]].
+Classification is a first pass from titles and the user's own words. ChatGPT replies in these threads are not official framework teachings; see [[notes/founder-framings-from-chatgpt]] and [[notes/ask-later]].
 
 Bashar is a primary framework: [[traditions/bashar]]. Screen recordings: [[notes/export-1-screen-recordings]].
 
@@ -14,7 +14,7 @@ Bashar is a primary framework: [[traditions/bashar]]. Screen recordings: [[notes
 - Categories after review: spiritual/philosophical threads are listed below; mixed threads that were mainly spiritual are listed under Mixed.
 - Phone screen recordings: **16** (9 transcribed with speech, 7 skipped). Summary: [[notes/export-1-screen-recordings]]
 
-Import log: [[questions/_import-log-2026-11-27]]. Themes: [[notes/dans-framings-from-chatgpt]], [[notes/recurring-themes-and-questions]]. Recordings: [[notes/export-1-screen-recordings]].
+Import log: [[questions/_import-log-2026-11-27]]. Themes: [[notes/founder-framings-from-chatgpt]], [[notes/recurring-themes-and-questions]]. Recordings: [[notes/export-1-screen-recordings]].
 
 ## Spiritual / philosophical
 

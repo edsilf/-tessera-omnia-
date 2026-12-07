@@ -11,10 +11,10 @@ Each gist has a quiet *echoed in:* line of links to the traditions and notes whe
 ## Self & creation
 
 - I create my own reality.
-  echoed in: [[traditions/seth-material]], [[traditions/abraham-hicks]], [[traditions/bashar]], [[notes/core-principles]], [[notes/law-of-attraction]], [[notes/dans-framings-from-chatgpt]]
+  echoed in: [[traditions/seth-material]], [[traditions/abraham-hicks]], [[traditions/bashar]], [[notes/core-principles]], [[notes/law-of-attraction]], [[notes/founder-framings-from-chatgpt]]
 
 - You get what you expect, assume, believe, and focus on — not merely what you desire.
-  echoed in: [[notes/dans-framings-from-chatgpt]], [[notes/core-principles]], [[traditions/abraham-hicks]], [[traditions/seth-material]]
+  echoed in: [[notes/founder-framings-from-chatgpt]], [[notes/core-principles]], [[traditions/abraham-hicks]], [[traditions/seth-material]]
 
 - Reality responds to the constancy of your assumption, and to the role you choose to play.
   echoed in: [[notes/core-principles]], [[traditions/seth-material]], [[notes/21-shaumbra-realizations]]
@@ -23,7 +23,7 @@ Each gist has a quiet *echoed in:* line of links to the traditions and notes whe
   echoed in: [[notes/core-principles]], [[notes/21-shaumbra-realizations]], [[traditions/crimson-circle]]
 
 - I Exist. I Am That I Am.
-  echoed in: [[notes/21-shaumbra-realizations]], [[notes/love-2-0]], [[traditions/mooji-advaita]], [[traditions/bashar]], [[notes/dans-framings-from-chatgpt]]
+  echoed in: [[notes/21-shaumbra-realizations]], [[notes/love-2-0]], [[traditions/mooji-advaita]], [[traditions/bashar]], [[notes/founder-framings-from-chatgpt]]
 
 - Everything is an act of consciousness, a role played for the experience of it.
   echoed in: [[notes/21-shaumbra-realizations]], [[notes/core-principles]], [[traditions/crimson-circle]]
@@ -37,10 +37,10 @@ Each gist has a quiet *echoed in:* line of links to the traditions and notes whe
 ## Love
 
 - Love is the holy grail, and the point is to find love, love within myself.
-  echoed in: [[notes/love-2-0]], [[notes/dans-framings-from-chatgpt]], [[notes/adamus-channel-themes]], [[notes/stop-seeking-approval-and-start-loving-yourself]]
+  echoed in: [[notes/love-2-0]], [[notes/founder-framings-from-chatgpt]], [[notes/adamus-channel-themes]], [[notes/stop-seeking-approval-and-start-loving-yourself]]
 
 - Love is you connecting with You.
-  echoed in: [[notes/love-2-0]], [[notes/adamus-seth-abraham-links]], [[notes/dans-framings-from-chatgpt]]
+  echoed in: [[notes/love-2-0]], [[notes/adamus-seth-abraham-links]], [[notes/founder-framings-from-chatgpt]]
 
 - Love is awareness and acceptance of yourself — who you are, and why you are here.
   echoed in: [[notes/love-2-0]], [[notes/core-principles]], [[traditions/crimson-circle]]
@@ -49,10 +49,10 @@ Each gist has a quiet *echoed in:* line of links to the traditions and notes whe
   echoed in: [[notes/love-2-0]], [[notes/adamus-channel-themes]], [[media/the-merlin-fields-excerpts]]
 
 - Love is an angelic sense, a way of perceiving yourself, others, and everyday life.
-  echoed in: [[notes/love-2-0]], [[notes/merabh]], [[media/the-sense-of-love-merabh]], [[notes/dans-framings-from-chatgpt]], [[notes/adamus-channel-themes]]
+  echoed in: [[notes/love-2-0]], [[notes/merabh]], [[media/the-sense-of-love-merabh]], [[notes/founder-framings-from-chatgpt]], [[notes/adamus-channel-themes]]
 
 - Love is the feeling of reconnecting with Source — your highest self, the core beingness of all things.
-  echoed in: [[notes/love-2-0]], [[notes/core-principles]], [[notes/dans-framings-from-chatgpt]]
+  echoed in: [[notes/love-2-0]], [[notes/core-principles]], [[notes/founder-framings-from-chatgpt]]
 
 - Stop seeking approval and start loving yourself. Your Inner Being is already loving you.
   echoed in: [[notes/stop-seeking-approval-and-start-loving-yourself]], [[traditions/abraham-hicks]], [[notes/love-2-0]]
@@ -66,13 +66,13 @@ Each gist has a quiet *echoed in:* line of links to the traditions and notes whe
 ## Allowing & presence
 
 - Observe what arises. Do not engage, do not identify — just watch, just be present. Be aware of Awareness; rest in your natural state.
-  echoed in: [[traditions/mooji-advaita]], [[notes/dans-framings-from-chatgpt]], [[notes/the-and]], [[notes/core-principles]]
+  echoed in: [[traditions/mooji-advaita]], [[notes/founder-framings-from-chatgpt]], [[notes/the-and]], [[notes/core-principles]]
 
 - I am here in my body, without agenda, without the need to fix something.
-  echoed in: [[media/60-second-workout]], [[notes/dans-framings-from-chatgpt]], [[traditions/mooji-advaita]], [[notes/the-and]]
+  echoed in: [[media/60-second-workout]], [[notes/founder-framings-from-chatgpt]], [[traditions/mooji-advaita]], [[notes/the-and]]
 
 - Allow energy to serve you, rather than managing or resisting it.
-  echoed in: [[notes/21-shaumbra-realizations]], [[notes/law-of-attraction]], [[media/true-law-of-attraction]], [[notes/adamus-channel-themes]], [[notes/dans-framings-from-chatgpt]]
+  echoed in: [[notes/21-shaumbra-realizations]], [[notes/law-of-attraction]], [[media/true-law-of-attraction]], [[notes/adamus-channel-themes]], [[notes/founder-framings-from-chatgpt]]
 
 - Realization is natural. You are not responsible for making it happen.
   echoed in: [[notes/21-shaumbra-realizations]], [[traditions/crimson-circle]]
@@ -89,19 +89,19 @@ Each gist has a quiet *echoed in:* line of links to the traditions and notes whe
   echoed in: [[notes/21-shaumbra-realizations]], [[notes/adamus-channel-themes]], [[traditions/crimson-circle]]
 
 - Energy is communications — nothing more, nothing less.
-  echoed in: [[notes/21-shaumbra-realizations]], [[notes/dans-framings-from-chatgpt]], [[traditions/crimson-circle]]
+  echoed in: [[notes/21-shaumbra-realizations]], [[notes/founder-framings-from-chatgpt]], [[traditions/crimson-circle]]
 
 - You are your own Infinite Energy Generator.
-  echoed in: [[notes/adamus-seth-abraham-links]], [[notes/dans-framings-from-chatgpt]], [[notes/21-shaumbra-realizations]]
+  echoed in: [[notes/adamus-seth-abraham-links]], [[notes/founder-framings-from-chatgpt]], [[notes/21-shaumbra-realizations]]
 
 - The true heart is the love felt in the chest, not mind thoughts or mind emotions.
-  echoed in: [[notes/law-of-attraction]], [[media/true-law-of-attraction]], [[notes/love-2-0]], [[notes/dans-framings-from-chatgpt]]
+  echoed in: [[notes/law-of-attraction]], [[media/true-law-of-attraction]], [[notes/love-2-0]], [[notes/founder-framings-from-chatgpt]]
 
 - Drama is an addiction to the rush of mind-emotion energy.
-  echoed in: [[media/true-law-of-attraction]], [[notes/law-of-attraction]], [[notes/adamus-channel-themes]], [[notes/dans-framings-from-chatgpt]]
+  echoed in: [[media/true-law-of-attraction]], [[notes/law-of-attraction]], [[notes/adamus-channel-themes]], [[notes/founder-framings-from-chatgpt]]
 
 - Stop energy-feeding. Self-love is the way out of victim-abuser cycles.
-  echoed in: [[notes/adamus-channel-themes]], [[notes/dans-framings-from-chatgpt]], [[notes/love-2-0]]
+  echoed in: [[notes/adamus-channel-themes]], [[notes/founder-framings-from-chatgpt]], [[notes/love-2-0]]
 
 ## Duality & the AND
 
@@ -115,7 +115,7 @@ Each gist has a quiet *echoed in:* line of links to the traditions and notes whe
   echoed in: [[notes/the-and]], [[sources/crimson-circle-walk-on-shoud-9]], [[media/beyond-the-lie-of-darkness]]
 
 - You are also a divine being, even in complete suffering.
-  echoed in: [[notes/the-and]], [[notes/dans-framings-from-chatgpt]], [[traditions/mooji-advaita]]
+  echoed in: [[notes/the-and]], [[notes/founder-framings-from-chatgpt]], [[traditions/mooji-advaita]]
 
 - Freedom is allowing that you have never done anything wrong.
   echoed in: [[notes/the-and]], [[notes/merabh]], [[media/beyond-the-lie-of-darkness]]
@@ -144,6 +144,6 @@ Each gist has a quiet *echoed in:* line of links to the traditions and notes whe
 - [[notes/stop-seeking-approval-and-start-loving-yourself]]
 - [[notes/adamus-channel-themes]]
 - [[notes/adamus-seth-abraham-links]]
-- [[notes/dans-framings-from-chatgpt]]
+- [[notes/founder-framings-from-chatgpt]]
 - [[notes/merabh]]
 - Traditions: [[traditions/crimson-circle]], [[traditions/abraham-hicks]], [[traditions/seth-material]], [[traditions/mooji-advaita]], [[traditions/bashar]]

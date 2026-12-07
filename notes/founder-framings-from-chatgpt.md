@@ -69,7 +69,7 @@ From *Good Feeling Choices* (2026-07-31):
 
 From *Exploring Reality* (2026-11-13): he shared a Mooji video and wrote, "If there was only one teacher whose materials you could still access...I think this would be my pick."
 
-From *Format Daniel Passage* (2026-11-20): "And so in the words of Muji, and so many others, your beingness, it is formless shapeless. There before there was a definition to make a shape. And that which creates all shapes and forms. I exist. The I am that I am."
+From a 2026-11-20 chat: "And so in the words of Muji, and so many others, your beingness, it is formless shapeless. There before there was a definition to make a shape. And that which creates all shapes and forms. I exist. The I am that I am."
 
 ## Enjoying life, and not living as a "spiritual identity"
 

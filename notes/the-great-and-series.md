@@ -90,7 +90,7 @@ The user asked for every official transcript in this series, and for Walk On Sho
 - Concept: [[notes/the-and]]
 - Tradition: [[traditions/crimson-circle]]
 - Thinkers: [[thinkers/adamus-saint-germain]]
-- The user's framing: [[notes/dans-framings-from-chatgpt]]
+- The user's framing: [[notes/founder-framings-from-chatgpt]]
 - Walk On Shoud 9 (related for the user, not part of this series): [[sources/crimson-circle-walk-on-shoud-9]], [[media/beyond-the-lie-of-darkness]]
 
 ## Sources

@@ -1,11 +1,11 @@
 # Recurring themes and questions (from ChatGPT export-1)
 
-These are questions and themes the user returns to in the first ChatGPT export. They are **his** concerns, gathered 2026-11-27. They are not official lists from the four frameworks. Index of threads: [[notes/chatgpt-index]]. Framings in his words: [[notes/dans-framings-from-chatgpt]].
+These are questions and themes the user returns to in the first ChatGPT export. They are **his** concerns, gathered 2026-11-27. They are not official lists from the four frameworks. Index of threads: [[notes/chatgpt-index]]. Framings in his words: [[notes/founder-framings-from-chatgpt]].
 
 ## Themes he keeps returning to
 
 1. **Consciousness, energy, and "I Exist / I Am."** How consciousness relates to energy (Crimson Circle: energy as communication), Realization 1, and being one's own Oneness. Early and late threads both start from "what is consciousness" and "I exist."
-2. **You create your own reality — by expectation, assumption, belief, and focus**, not by desire alone. He reads Seth and Abraham as saying the same thing in different words. See [[notes/dans-framings-from-chatgpt]] and [[notes/core-principles]].
+2. **You create your own reality — by expectation, assumption, belief, and focus**, not by desire alone. He reads Seth and Abraham as saying the same thing in different words. See [[notes/founder-framings-from-chatgpt]] and [[notes/core-principles]].
 3. **Allowing vs reaching for a better-feeling thought.** Adamus / Shaumbra language of allowing energy to serve you, set next to Abraham's better-feeling thought. He asks whether the Abraham move is healthy guidance or a kind of micromanagement.
 4. **Mooji's observe-and-let-it-dissolve**, placed beside Abraham's good-feeling energy: "aware of your Awareness" and good flow at once.
 5. **Enjoying life / not being pinched off from Source.** Abraham-style pinched-off language, Adamus-style "would you just enjoy your life already," and threads on arriving lighter, lost in thoughts, overanalysis, escaping dark beliefs, and *Feeling Cut Off Life*.
@@ -35,6 +35,6 @@ Zen, Watts, Christ/Yeshua, and other named teachers (Solara An-Ra, Zhi Gang Sha)
 ## Related
 
 - [[notes/chatgpt-index]]
-- [[notes/dans-framings-from-chatgpt]]
+- [[notes/founder-framings-from-chatgpt]]
 - [[notes/core-principles]]
 - [[notes/21-shaumbra-realizations]]

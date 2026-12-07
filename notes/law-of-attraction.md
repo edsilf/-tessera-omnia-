@@ -32,13 +32,13 @@ From a 2026-11-28 Tessera Omnia conversation, in the user's words. This is **The
 
 > He properly defined the difference between mind thoughts and mind emotions, which mimic true angelic sentience and feelings, and actual true heart, which has to do with love and the highest frequencies, the beautiful things felt in the heart. This is why he said the law of attraction is kind of a flawed thing. Also his explanation of why people are so addicted to drama: the intensity of mind emotions generates a lot of energy, people get addicted to that, that's why people throw drama bombs around all the time.
 
-Also filed in [[notes/dans-framings-from-chatgpt]] and [[media/true-law-of-attraction]].
+Also filed in [[notes/founder-framings-from-chatgpt]] and [[media/true-law-of-attraction]].
 
 ## Related
 
 - Traditions: [[traditions/abraham-hicks]], [[traditions/crimson-circle]]
 - Media: [[media/true-law-of-attraction]], [[media/esther-hicks-why-negative-emotions-are-actually-guidance]], [[media/official-book-preview-2-the-art-of-allowing]]
-- Notes: [[notes/love-2-0]], [[notes/seth-assumption]] (Seth: reality responds to the constancy of assumption; beside Neville's law of assumption), [[notes/adamus-seth-abraham-links]], [[notes/adamus-channel-themes]], [[notes/core-principles]], [[notes/dans-framings-from-chatgpt]], [[notes/stop-seeking-approval-and-start-loving-yourself]], [[notes/abraham-negative-emotion-as-guidance]], [[texts/the-art-of-allowing]]
+- Notes: [[notes/love-2-0]], [[notes/seth-assumption]] (Seth: reality responds to the constancy of assumption; beside Neville's law of assumption), [[notes/adamus-seth-abraham-links]], [[notes/adamus-channel-themes]], [[notes/core-principles]], [[notes/founder-framings-from-chatgpt]], [[notes/stop-seeking-approval-and-start-loving-yourself]], [[notes/abraham-negative-emotion-as-guidance]], [[texts/the-art-of-allowing]]
 - Thinkers: [[thinkers/adamus-saint-germain]], [[thinkers/esther-hicks]], [[thinkers/neville-goddard]], [[thinkers/jane-roberts]]
 
 ## Sources

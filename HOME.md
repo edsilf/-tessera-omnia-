@@ -35,7 +35,7 @@ Tessera Omnia is a spiritual and philosophical self-help chatbot with a Markdown
 - [[media/adamus-saint-germain-youtube-channel]]
 - [[notes/chatgpt-index]]
 - [[notes/export-1-screen-recordings]]
-- [[notes/dans-framings-from-chatgpt]]
+- [[notes/founder-framings-from-chatgpt]]
 - [[notes/recurring-themes-and-questions]]
 - [[traditions/bashar]]
 - [[media/official-youtube-channels]]

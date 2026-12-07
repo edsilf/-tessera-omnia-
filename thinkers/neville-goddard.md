@@ -4,7 +4,7 @@
 
 Teacher of the **law of assumption**: you occupy the inner state of the wish already fulfilled, and experience conforms to the state you are in. In this brain he sits beside Seth's teaching that reality responds to the constancy of your assumption ([[notes/seth-assumption]]), and beside [[traditions/abraham-hicks]] and [[notes/law-of-attraction]].
 
-The user pointed to this link themselves after the *Ask Reality* transcript, naming the "state of the wish fulfilled" as something covered there, and noting how cleanly Abraham fits with it. See [[notes/dans-framings-from-chatgpt]].
+The user pointed to this link themselves after the *Ask Reality* transcript, naming the "state of the wish fulfilled" as something covered there, and noting how cleanly Abraham fits with it. See [[notes/founder-framings-from-chatgpt]].
 
 ## Associated traditions
 

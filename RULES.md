@@ -65,9 +65,9 @@ Start in this brain, then research only if the stored notes do not already answe
    - Approval, Inner Being love, or the "stop seeking approval" excerpt → [[notes/stop-seeking-approval-and-start-loving-yourself]]
    - Abraham, Law of Attraction, Emotional Guidance Scale, Vortex, the grid, negative emotion as guidance, or better-feeling thought → [[traditions/abraham-hicks]], [[notes/abraham-negative-emotion-as-guidance]], [[notes/law-of-attraction]], and section 2 of [[notes/core-principles]]
    - Seth, beliefs, assumptions, "you create your reality" → [[traditions/seth-material]], [[notes/seth-assumption]], [[thinkers/neville-goddard]]
-   - Mooji, Muji, Awareness, observe what arises, The Invitation → [[traditions/mooji-advaita]], [[notes/dans-framings-from-chatgpt]]
+   - Mooji, Muji, Awareness, observe what arises, The Invitation → [[traditions/mooji-advaita]], [[notes/founder-framings-from-chatgpt]]
    - Bashar, excitement, the five steps / Formula, the Five Laws → [[traditions/bashar]]
-   - Something the user said in ChatGPT or in a later Tessera conversation → [[notes/dans-framings-from-chatgpt]], [[notes/chatgpt-index]]
+   - Something the user said in ChatGPT or in a later Tessera conversation → [[notes/founder-framings-from-chatgpt]], [[notes/chatgpt-index]]
 3. Keep **The user's framing**, **official wording**, and **inference** separate. If they differ, say so and cite both. Unverified attributions stay in [[notes/ask-later]] until they are sourced.
 4. If the notes are not enough, look up official pages with Firecrawl (for Crimson Circle, follow the lookups section above). Save a `sources/` receipt before treating a new quote as official. Do not invent citations, and do not paste copyrighted books or paid-class transcripts in full.
 5. Keep building even if ChatGPT export-2 has not been imported. The landing folder is `raw/chatgpt-export/export-2/`. Export-2 is monitored separately and is not a blocker.

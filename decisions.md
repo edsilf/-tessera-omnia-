@@ -28,7 +28,7 @@ The user's operating principles, in their own words and marked as their framing,
 
 ## 2026-11-27: ChatGPT export-1 imported; Muji confirmed as Mooji from the user's own chats
 
-**Decision:** Import the user's first ChatGPT export into Tessera Omnia as source-backed history of *their* questions and framings, not as official framework text. The zip stays at `raw/chatgpt-export/export-1-2026-11-26.zip`. Original export files were extracted to `raw/chatgpt-export/export-1/` and left unedited. Every conversation has a markdown transcript in `export-1/transcripts/`. Spiritual and mixed threads are indexed in [[notes/chatgpt-index]] and summarized in [[notes/dans-framings-from-chatgpt]] and [[notes/recurring-themes-and-questions]]. ChatGPT replies and citations go to [[notes/ask-later]] until they are checked. A second export will use `raw/chatgpt-export/export-2/`.
+**Decision:** Import the user's first ChatGPT export into Tessera Omnia as source-backed history of *their* questions and framings, not as official framework text. The zip stays at `raw/chatgpt-export/export-1-2026-11-26.zip`. Original export files were extracted to `raw/chatgpt-export/export-1/` and left unedited. Every conversation has a markdown transcript in `export-1/transcripts/`. Spiritual and mixed threads are indexed in [[notes/chatgpt-index]] and summarized in [[notes/founder-framings-from-chatgpt]] and [[notes/recurring-themes-and-questions]]. ChatGPT replies and citations go to [[notes/ask-later]] until they are checked. A second export will use `raw/chatgpt-export/export-2/`.
 
 The user's export uses both "Muji" and "Mooji" for the Advaita teacher Mooji (observe what arises; aware of Awareness). That confirms the 2026-11-25 working identification.
 

@@ -27,6 +27,6 @@ The mechanics, and the user's framing, are in [[notes/seth-assumption]].
 ## Related
 
 - Tradition: [[traditions/seth-material]]
-- Notes: [[notes/seth-assumption]], [[notes/core-principles]], [[notes/law-of-attraction]], [[notes/dans-framings-from-chatgpt]]
+- Notes: [[notes/seth-assumption]], [[notes/core-principles]], [[notes/law-of-attraction]], [[notes/founder-framings-from-chatgpt]]
 - Thinkers: [[thinkers/jane-roberts]], [[thinkers/neville-goddard]]
 - Media: [[media/seth-revealed-think-this-one-thought]]

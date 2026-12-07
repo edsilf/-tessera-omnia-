@@ -32,7 +32,7 @@ It is an AI-generated *Consciousness Decoded* discussion (Rachel and Julian), no
 
 
 - Tradition: [[traditions/crimson-circle]], [[traditions/mooji-advaita]]
-- Notes: [[notes/the-and]], [[notes/dans-framings-from-chatgpt]], [[notes/core-principles]]
+- Notes: [[notes/the-and]], [[notes/founder-framings-from-chatgpt]], [[notes/core-principles]]
 - Media: [[media/release-identity-and-gain-wisdom-wizdom-shoud-1-recap]], [[media/wisdom-decoded]] (secondary, AI-generated discussion), [[media/60-second-workout]]
 - Thinkers: [[thinkers/adamus-saint-germain]], [[thinkers/mooji]]
 - Lookup: [[skills-drafts/crimson-circle-lookup]]

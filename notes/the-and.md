@@ -39,9 +39,9 @@ From a 2026-11-28 Tessera Omnia conversation, in the user's words. This is **The
 
 > The AND series is extremely important to me because it corresponds with a way out of duality and a way to recognize and realize that I am also a divine being, even if I'm in complete and total suffering. This created a very intense awareness of being in an illusion of darkness, with a lot of negativity within myself, and also being completely separate from it as the observer. This is another thing that Mooji teaches quite a bit about: watching, being presence, watching your thoughts. Do not engage with, do not identify with, just watching them, just being present. This has a similar, almost the same effect.
 
-The comparison with Mooji — watching, being presence, not engaging or identifying with thoughts — is the user's. It is not an official Crimson Circle or official Mooji statement that the two teachings are the same. See [[traditions/mooji-advaita]] and [[notes/core-principles]]. Also filed in [[notes/dans-framings-from-chatgpt]].
+The comparison with Mooji — watching, being presence, not engaging or identifying with thoughts — is the user's. It is not an official Crimson Circle or official Mooji statement that the two teachings are the same. See [[traditions/mooji-advaita]] and [[notes/core-principles]]. Also filed in [[notes/founder-framings-from-chatgpt]].
 
-In the same conversation he also compared the [[media/60-second-workout]] to that presence: just being here in the body, without agenda or the need to fix something. His words are in [[notes/dans-framings-from-chatgpt]] and on the workout note.
+In the same conversation he also compared the [[media/60-second-workout]] to that presence: just being here in the body, without agenda or the need to fix something. His words are in [[notes/founder-framings-from-chatgpt]] and on the workout note.
 
 On 2026-11-28 he also sent an official recap of Wizdom Shoud 1, *The Wisdom Pause* ([[notes/the-wisdom-pause]], [[media/release-identity-and-gain-wisdom-wizdom-shoud-1-recap]]), and said it fits very well with Mooji's presence and beingness, and that wisdom is sort of like an openness. That comparison is the user's, and that Shoud is from the later *Wizdom Series*, not from *The Great Ænd Series*. It sits beside this observer / presence thread without replacing the official AND wording above.
 
@@ -52,7 +52,7 @@ On 2026-11-28 he also sent an official recap of Wizdom Shoud 1, *The Wisdom Paus
 - Tradition: [[traditions/crimson-circle]]
 - Thinkers: [[thinkers/adamus-saint-germain]]
 - Mooji (the user's comparison, witnessing / observer): [[traditions/mooji-advaita]]
-- Notes: [[notes/core-principles]], [[notes/love-2-0]], [[notes/dans-framings-from-chatgpt]], [[notes/the-wisdom-pause]]
+- Notes: [[notes/core-principles]], [[notes/love-2-0]], [[notes/founder-framings-from-chatgpt]], [[notes/the-wisdom-pause]]
 - Media: [[media/release-identity-and-gain-wisdom-wizdom-shoud-1-recap]] (official Wizdom Shoud 1 recap; the user links it to Mooji presence)
 - Media (secondary, AI-generated discussion that leans on the AND): [[media/kuthumi-lal-singh-merlin-ai-podcast-review]]
 

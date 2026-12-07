@@ -76,7 +76,7 @@ In the same Merlin Fields excerpts, after the Adamus Love 2.0 passage, a later s
 
 - Tradition: [[traditions/crimson-circle]]
 - Thinkers: [[thinkers/adamus-saint-germain]], [[thinkers/geoffrey-hoppe]]
-- Notes: [[notes/21-shaumbra-realizations]], [[notes/core-principles]], [[notes/the-and]], [[notes/law-of-attraction]], [[notes/adamus-seth-abraham-links]] (the user: “Love is you connecting with You”), [[notes/dans-framings-from-chatgpt]], [[notes/stop-seeking-approval-and-start-loving-yourself]] (Abraham-Hicks self-love / approval excerpt)
+- Notes: [[notes/21-shaumbra-realizations]], [[notes/core-principles]], [[notes/the-and]], [[notes/law-of-attraction]], [[notes/adamus-seth-abraham-links]] (the user: “Love is you connecting with You”), [[notes/founder-framings-from-chatgpt]], [[notes/stop-seeking-approval-and-start-loving-yourself]] (Abraham-Hicks self-love / approval excerpt)
 - Media: [[media/the-merlin-fields-excerpts]], [[media/true-law-of-attraction]] (the user reads “true heart” in that clip through this Love 2.0 framing), [[media/official-youtube-channels]]
 - Media (secondary, AI-generated discussion): [[media/yeshua-sananda-merlin-ai-podcast-review]], [[media/beloved-st-germain-merlin-ai-podcast-review]]
 

@@ -51,7 +51,7 @@ Seth's assumption mechanics, and how they sit beside Abraham and Neville, are in
 
 - Traditions: [[traditions/crimson-circle]], [[traditions/abraham-hicks]], [[traditions/seth-material]]
 - Thinkers: [[thinkers/adamus-saint-germain]], [[thinkers/esther-hicks]], [[thinkers/jane-roberts]], [[thinkers/neville-goddard]]
-- Notes: [[notes/seth-assumption]], [[notes/law-of-attraction]], [[notes/love-2-0]], [[notes/core-principles]], [[notes/dans-framings-from-chatgpt]], [[notes/stop-seeking-approval-and-start-loving-yourself]]
+- Notes: [[notes/seth-assumption]], [[notes/law-of-attraction]], [[notes/love-2-0]], [[notes/core-principles]], [[notes/founder-framings-from-chatgpt]], [[notes/stop-seeking-approval-and-start-loving-yourself]]
 - Media: [[media/true-law-of-attraction]], [[media/seth-revealed-ask-reality-this-way]]
 
 > The user found this comparison quite helpful and interesting (2026-11-28).

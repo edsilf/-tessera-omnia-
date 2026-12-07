@@ -20,7 +20,7 @@
 ## Knowledge files written from the spiritual/mixed threads
 
 - [[notes/chatgpt-index]]
-- [[notes/dans-framings-from-chatgpt]]
+- [[notes/founder-framings-from-chatgpt]]
 - [[notes/recurring-themes-and-questions]]
 - [[notes/ask-later]]
 - Updates to [[notes/core-principles]], [[thinkers/mooji]], [[HOME]], [[decisions]], [[inbox]]

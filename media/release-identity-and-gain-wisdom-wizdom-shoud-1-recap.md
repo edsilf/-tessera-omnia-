@@ -37,7 +37,7 @@ One short line from the captions: "Wisdom is a compass." And: "It's not a thing.
 
 ## Related
 
-- Notes: [[notes/the-wisdom-pause]], [[notes/the-and]], [[notes/dans-framings-from-chatgpt]]
+- Notes: [[notes/the-wisdom-pause]], [[notes/the-and]], [[notes/founder-framings-from-chatgpt]]
 - Tradition: [[traditions/crimson-circle]], [[traditions/mooji-advaita]] (the user's comparison with presence and beingness)
 - Media: [[media/60-second-workout]], [[media/wisdom-decoded]] (secondary AI discussion of wisdom; the user designated it not core), [[media/official-youtube-channels]], [[media/crimson-circle-ai-podcast-summaries]]
 - Thinkers: [[thinkers/adamus-saint-germain]]

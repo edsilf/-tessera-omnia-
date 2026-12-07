@@ -39,13 +39,13 @@ From a later 2026-11-28 Tessera Omnia conversation, **User-provided**, in their 
 
 > The 60-second workout is really also just like the Mooji thing about pure presence. It's just: I am here in my body, without agenda, without the need to fix something, just I am here in my body. Very zen.
 
-He is comparing it to Mooji's teaching of pure presence. That comparison is the user's. See [[traditions/mooji-advaita]] and [[notes/dans-framings-from-chatgpt]]. It also sits with the observer in [[notes/the-and]]: just being here in the body, without agenda or the need to fix something.
+He is comparing it to Mooji's teaching of pure presence. That comparison is the user's. See [[traditions/mooji-advaita]] and [[notes/founder-framings-from-chatgpt]]. It also sits with the observer in [[notes/the-and]]: just being here in the body, without agenda or the need to fix something.
 
 The official Wizdom Shoud 1 recap the user sent later that day ([[media/release-identity-and-gain-wisdom-wizdom-shoud-1-recap]], [[notes/the-wisdom-pause]]) sits on the same thread: a wisdom pause instead of rushing to fix, and the user's sense that wisdom is sort of like an openness, fitting Mooji's presence and beingness. That comparison is the user's.
 
 ## Related
 
-- Notes: [[notes/merabh]], [[notes/the-and]], [[notes/the-wisdom-pause]], [[notes/dans-framings-from-chatgpt]], [[traditions/crimson-circle]], [[traditions/mooji-advaita]]
+- Notes: [[notes/merabh]], [[notes/the-and]], [[notes/the-wisdom-pause]], [[notes/founder-framings-from-chatgpt]], [[traditions/crimson-circle]], [[traditions/mooji-advaita]]
 - Media: [[media/beyond-the-lie-of-darkness]], [[media/release-identity-and-gain-wisdom-wizdom-shoud-1-recap]], [[media/official-youtube-channels]]
 - Thinkers: [[thinkers/adamus-saint-germain]]
 

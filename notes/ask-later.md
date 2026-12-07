@@ -30,5 +30,5 @@ When a claim is checked, move it to Processed and link the `sources/` receipt â€
 ## Related
 
 - [[notes/chatgpt-index]]
-- [[notes/dans-framings-from-chatgpt]]
+- [[notes/founder-framings-from-chatgpt]]
 - [[questions/_import-log-2026-11-27]]

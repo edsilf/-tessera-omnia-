@@ -56,7 +56,7 @@ A complete official bibliography was not compiled in this light pass. Use the of
 ## Related
 
 - Thinkers: [[thinkers/bashar]], [[thinkers/darryl-anka]]
-- Notes: [[notes/core-principles]], [[notes/recurring-themes-and-questions]], [[notes/dans-framings-from-chatgpt]]
+- Notes: [[notes/core-principles]], [[notes/recurring-themes-and-questions]], [[notes/founder-framings-from-chatgpt]]
 
 ## The user's relationship to this tradition
 

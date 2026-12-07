@@ -39,7 +39,7 @@ From a 2026-11-28 Tessera Omnia conversation, in the user's words:
 
 > Reality works based on the constancy of your assumption (from Seth). It's about what you know is, not necessarily what you want to be. What you know is malleable and is not the ultimate truth, but what you know is the ultimate truth of what you experience. It's based on the constancy of your assumption. Seth's way helps my conscious mind understand how things work without going crazy.
 
-This is the same family as his earlier wording, already in [[notes/core-principles]] and [[notes/dans-framings-from-chatgpt]]: reality responds to the constancy of your assumption; you get what you expect, assume, believe, and focus on — not merely what you desire; and, from the TTS chat, "Assumption is close enough to belief system to be able to be considered synonymous in this specific context slash teaching." He also put it this way: "Assumption is sort of a background Focus and Intention and creates your Disposition and Reality Reflects accordingly."
+This is the same family as his earlier wording, already in [[notes/core-principles]] and [[notes/founder-framings-from-chatgpt]]: reality responds to the constancy of your assumption; you get what you expect, assume, believe, and focus on — not merely what you desire; and, from the TTS chat, "Assumption is close enough to belief system to be able to be considered synonymous in this specific context slash teaching." He also put it this way: "Assumption is sort of a background Focus and Intention and creates your Disposition and Reality Reflects accordingly."
 
 On 2026-11-01, in that same TTS thread, he connected the "state of the wish fulfilled" in the first video with Abraham, and with [[thinkers/neville-goddard]]'s law of assumption.
 
@@ -48,7 +48,7 @@ On 2026-11-01, in that same TTS thread, he connected the "state of the wish fulf
 - Tradition: [[traditions/seth-material]]
 - Thinkers: [[thinkers/jane-roberts]], [[thinkers/neville-goddard]], [[thinkers/esther-hicks]]
 - Traditions also: [[traditions/abraham-hicks]]
-- Notes: [[notes/core-principles]], [[notes/law-of-attraction]], [[notes/adamus-seth-abraham-links]], [[notes/dans-framings-from-chatgpt]]
+- Notes: [[notes/core-principles]], [[notes/law-of-attraction]], [[notes/adamus-seth-abraham-links]], [[notes/founder-framings-from-chatgpt]]
 - Media: [[media/seth-revealed-ask-reality-this-way]], [[media/seth-revealed-think-this-one-thought]]
 
 ## Sources

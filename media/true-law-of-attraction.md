@@ -54,11 +54,11 @@ The user sent this official video on 2026-11-28 (the link was pasted twice; it i
 
 > He properly defined the difference between mind thoughts and mind emotions, which mimic true angelic sentience and feelings, and actual true heart, which has to do with love and the highest frequencies, the beautiful things felt in the heart. This is why he said the law of attraction is kind of a flawed thing. Also his explanation of why people are so addicted to drama: the intensity of mind emotions generates a lot of energy, people get addicted to that, that's why people throw drama bombs around all the time.
 
-See also [[notes/dans-framings-from-chatgpt]], [[notes/law-of-attraction]], and the energy-feeding / drama theme on the channel ([[notes/adamus-channel-themes]]).
+See also [[notes/founder-framings-from-chatgpt]], [[notes/law-of-attraction]], and the energy-feeding / drama theme on the channel ([[notes/adamus-channel-themes]]).
 
 ## Related
 
-- Notes: [[notes/law-of-attraction]], [[notes/love-2-0]], [[notes/adamus-seth-abraham-links]], [[notes/adamus-channel-themes]], [[notes/dans-framings-from-chatgpt]], [[notes/adamus-channel-index]], [[notes/21-shaumbra-realizations]]
+- Notes: [[notes/law-of-attraction]], [[notes/love-2-0]], [[notes/adamus-seth-abraham-links]], [[notes/adamus-channel-themes]], [[notes/founder-framings-from-chatgpt]], [[notes/adamus-channel-index]], [[notes/21-shaumbra-realizations]]
 - Traditions: [[traditions/crimson-circle]], [[traditions/abraham-hicks]]
 - Media: [[media/adamus-saint-germain-youtube-channel]], [[media/official-youtube-channels]]
 - Thinkers: [[thinkers/adamus-saint-germain]]
